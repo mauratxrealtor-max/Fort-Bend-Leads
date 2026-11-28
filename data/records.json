@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-27T17:16:06.672339Z",
+  "fetched_at": "2026-11-28T16:00:32.804001Z",
   "source": "Fort Bend County Clerk + Fort Bend CAD",
   "date_range": {
-    "from": "2026-08-29",
-    "to": "2026-11-27"
+    "from": "2026-08-30",
+    "to": "2026-11-28"
   },
   "total": 258,
   "with_address": 228,
@@ -5310,14 +5310,14 @@
       "amount": "",
       "legal": "",
       "clerk_url": "https://ccweb.co.fort-bend.tx.us/RealEstate/SearchResults.aspx?global_id=OPR700940800&type=dtl",
-      "prop_address": "6611 Bella Meda LN",
-      "prop_city": "Katy",
+      "prop_address": "4607 Shaded Arbor WAY",
+      "prop_city": "Sugar Land",
       "prop_state": "TX",
-      "prop_zip": "77494",
-      "mail_address": "6611 Bella Meda LN",
-      "mail_city": "Katy",
+      "prop_zip": "77479",
+      "mail_address": "4607 Shaded Arbor WAY",
+      "mail_city": "Sugar Land",
       "mail_state": "TX",
-      "mail_zip": "77494",
+      "mail_zip": "77479",
       "flags": [],
       "score": 35
     },
